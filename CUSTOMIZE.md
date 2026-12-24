@@ -61,7 +61,37 @@ that the theme is selected in **Settings > Appearance & Behavior > Appearance > 
 that no explicit overrides are set in **Settings > Editor > Color Scheme** — those layer on top
 of the theme. Likewise, a custom Accent colour overrides `--accent`.
 
-## 4. Keep your changes across updates
+## 4. Back up before uninstalling
+
+Uninstalling Mori removes its folder under `plugins/fgbg.mori/`, including every local edit.
+The installed package does not remember your customisations.
+
+Before uninstalling, copy the theme files you changed to a folder outside the plugins
+directory, for example:
+
+```text
+%USERPROFILE%\Documents\mori-custom\
+```
+
+Copy either the individual `*.theme.json` / `*.scheme.json` files or the whole `themes/`
+folder. Keep the backup when you update Mori as well — replacing the plugin replaces the
+installed files.
+
+## 5. Reinstall and restore your customized theme
+
+1. Reinstall Mori from the marketplace or from a package (see the Install section of the
+   [README](README.md)).
+2. Open the newly installed folder:
+   `%APPDATA%\ai.l0ng.openidea\plugins\fgbg.mori\<version>\themes\`
+3. Copy your backed-up customized files into `themes/` and overwrite the originals.
+4. Restart OpenIDEA or reload the theme, then select the theme in
+   **Settings > Appearance & Behavior > Appearance > Theme**.
+
+If the reinstall is a newer Mori version, compare your backup with the new theme files first:
+new tokens may have been added. Merging your edits into the new files keeps any new defaults
+while preserving your custom colours.
+
+## 6. Keep your changes across updates
 
 Edits made directly in the installed folder are local only:
 
