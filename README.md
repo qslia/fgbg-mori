@@ -42,6 +42,11 @@ their own colours: the theme does not repaint the code. Only the comment family 
   **Settings › Plugins › ⚙ › Install Plugin from Package File…**.
 * Then **Settings › Appearance & Behavior › Appearance › Theme** → Mori.
 
+## Customize
+
+You can edit the installed theme JSON files to tweak colours locally. See
+[Customizing an installed theme](CUSTOMIZE.md).
+
 ## Capabilities
 
 None. A theme plugin is data only — the manifest has no `wasm` and no `[capabilities]`, so installing
