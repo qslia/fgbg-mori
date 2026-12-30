@@ -7,6 +7,7 @@
     "--bg-active": "#74b481",
     "--bg-app": "#a9d2ae",
     "--bg-backdrop": "#7eb98a",
+    "--bg-breakpoint-line": "#9dbff0",
     "--bg-button": "#8ec299",
     "--bg-checkbox": "#8ec299",
     "--bg-control": "#8ec299",
