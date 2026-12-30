@@ -1,7 +1,7 @@
 # Data-only theme plugin: no wasm, no capabilities.
 id = "fgbg.mori"
 name = "Mori"
-version = "0.3.0"
+version = "0.3.1"
 description = "Mung-bean light themes in four depths: layered surfaces, three text tiers, neutral borders."
 authors = ["fgbg"]
 license = "MIT"
